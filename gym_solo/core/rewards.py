@@ -20,6 +20,7 @@ class Reward(ABC):
 
 
 @dataclass
+@dataclass
 class _WeightedReward:
   reward: Reward
   weight: float
