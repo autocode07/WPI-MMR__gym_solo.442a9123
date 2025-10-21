@@ -8,15 +8,17 @@ import pybullet as p
 from gym_solo import solo_types
 
 
-class Reward(ABC):  
-  @abstractmethod
-  def compute(self) -> solo_types.reward:
-    """Compute the reward for the current state.
+class Reward(ABC):
+
+    @abstractmethod
+    def compute(self) ->solo_types.reward:
+        """Compute the reward for the current state.
 
     Returns:
       solo_types.reward: The reward evalulated at the current state.
     """
-    pass
+        """TODO: Implement this function"""
+        pass
 
 
 @dataclass
